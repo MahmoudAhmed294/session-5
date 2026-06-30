@@ -1,0 +1,17 @@
+/* Base look shared by every tab */
+.tab {
+  /* Spacing inside the tab */
+  padding: 8px 16px;
+  /* Light border to define the tab shape */
+  border: 1px solid #d1d5db;
+  /* Pointer cursor signals it's clickable */
+  cursor: pointer;
+}
+
+/* Extra styles applied ONLY when the "active" class is present */
+.active {
+  /* Highlight color for the selected tab */
+  background-color: #2563eb;
+  /* White text for contrast on the blue */
+  color: white;
+}

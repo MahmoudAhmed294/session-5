@@ -1,0 +1,26 @@
+/* Turns the nav into a flex container so children sit in a row */
+.navbar {
+  /* Activates flexbox layout for the children */
+  display: flex;
+  /* Pushes logo to the left and links to the right (space between them) */
+  justify-content: space-between;
+  /* Vertically centers items on the same line */
+  align-items: center;
+  /* Inner spacing around the bar */
+  padding: 12px 16px;
+  /* Light background to make the bar visible */
+  background-color: #f3f4f6;
+}
+
+/* The brand/logo text */
+.logo {
+  font-weight: bold;
+}
+
+/* Groups the links in their own row */
+.nav-links {
+  /* Flex again so the links sit side by side */
+  display: flex;
+  /* Space between each link */
+  gap: 16px;
+}

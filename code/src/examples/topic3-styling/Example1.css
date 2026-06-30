@@ -1,0 +1,20 @@
+/* Styles the primary action button so it stands out */
+.primary-button {
+  /* Blue background to signal the main action */
+  background-color: #2563eb;
+  /* White text for contrast against the blue */
+  color: white;
+  /* Space inside the button so text isn't cramped */
+  padding: 8px 16px;
+  /* Removes the default browser border */
+  border: none;
+  /* Soft rounded corners */
+  border-radius: 6px;
+  /* Shows a hand cursor to signal it's clickable */
+  cursor: pointer;
+}
+
+/* Darkens the button when the mouse hovers over it */
+.primary-button:hover {
+  background-color: #1d4ed8;
+}

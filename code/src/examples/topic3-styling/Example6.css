@@ -1,0 +1,26 @@
+/* Base button styles, always applied via the "btn" class */
+.btn {
+  /* Inner spacing */
+  padding: 8px 16px;
+  /* No default border */
+  border: none;
+  /* Rounded corners */
+  border-radius: 6px;
+  /* Clickable cursor */
+  cursor: pointer;
+}
+
+/* Applied only when clsx includes "btn--active" */
+.btn--active {
+  /* Green to show the active/on state */
+  background-color: #16a34a;
+  color: white;
+}
+
+/* Applied only when clsx includes "btn--disabled" */
+.btn--disabled {
+  /* Faded look to signal it can't be clicked */
+  opacity: 0.5;
+  /* Show the not-allowed cursor */
+  cursor: not-allowed;
+}

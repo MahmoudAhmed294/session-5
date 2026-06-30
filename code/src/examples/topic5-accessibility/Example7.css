@@ -1,0 +1,15 @@
+/* Space out the focusable items so the focus ring is easy to see */
+.focusable {
+  /* Show each on its own line with breathing room */
+  display: block;
+  margin-bottom: 12px;
+}
+
+/* A clear, high-contrast focus ring for keyboard users */
+/* :focus-visible only shows the ring for keyboard focus, not mouse clicks */
+.focusable:focus-visible {
+  /* Thick outline so the focused element is obvious */
+  outline: 3px solid #2563eb;
+  /* Small gap between the element and its outline */
+  outline-offset: 2px;
+}

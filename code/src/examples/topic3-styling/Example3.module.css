@@ -1,0 +1,24 @@
+/* In a CSS Module these class names are LOCAL to this file. */
+/* The build tool rewrites them to unique names, preventing conflicts. */
+
+/* The card container — boxed and separated from the page */
+.card {
+  /* Light border to outline the card */
+  border: 1px solid #d1d5db;
+  /* Inner spacing so content isn't against the edges */
+  padding: 16px;
+  /* Rounded corners for a softer look */
+  border-radius: 8px;
+}
+
+/* The card's heading */
+.title {
+  /* Dark text for strong contrast */
+  color: #111827;
+  /* Remove the default top margin so it sits flush in the card */
+  margin-top: 0;
+}
+
+.title-home {
+  
+}

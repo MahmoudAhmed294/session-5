@@ -1,0 +1,21 @@
+/* Makes the container a grid with 3 equal columns */
+.gallery {
+  /* Activates CSS Grid */
+  display: grid;
+  /* Three columns, each taking an equal fraction (1fr) of the width */
+  grid-template-columns: repeat(3, 1fr);
+  /* Space between grid cells, both rows and columns */
+  gap: 12px;
+}
+
+/* Each product cell */
+.product-card {
+  /* Border to outline the card */
+  border: 1px solid #e5e7eb;
+  /* Inner spacing */
+  padding: 16px;
+  /* Rounded corners */
+  border-radius: 8px;
+  /* Center the text inside the cell */
+  text-align: center;
+}

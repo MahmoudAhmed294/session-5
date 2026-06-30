@@ -1,0 +1,71 @@
+/* Reset default body margins so the layout fills the screen */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+/* Two-column app shell: sidebar nav + main stage */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left navigation column with its own scroll */
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  border-right: 1px solid #e5e7eb;
+  padding: 12px;
+  overflow-y: auto;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Spacing between topic groups */
+.topic-group {
+  margin-bottom: 16px;
+}
+
+/* Topic heading in the sidebar */
+.topic-name {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0 0 6px;
+}
+
+/* Each example link is a full-width button */
+.nav-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 6px 8px;
+  margin-bottom: 2px;
+  border: none;
+  background: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* Hover feedback for nav items */
+.nav-item:hover {
+  background-color: #f3f4f6;
+}
+
+/* Highlight the selected example */
+.nav-item.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Main content area where the example renders */
+.stage {
+  flex: 1;
+  padding: 24px;
+}
+
+/* Title above the rendered example */
+.stage-title {
+  margin-top: 0;
+  color: #111827;
+}

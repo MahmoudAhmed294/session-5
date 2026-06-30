@@ -1,0 +1,8 @@
+/* Global rule: applies to EVERY element with className="title" */
+/* This is the conflict — Header and Sidebar both get these styles */
+.title {
+  /* Purple text shared by all titles whether we want it or not */
+  color: #7c3aed;
+  /* Bottom margin to separate the title from content below */
+  margin-bottom: 8px;
+}

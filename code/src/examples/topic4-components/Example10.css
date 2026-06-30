@@ -1,0 +1,54 @@
+/* Flexbox navbar: logo left, links right */
+.ui-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #111827;
+  color: white;
+}
+
+/* Brand text */
+.ui-logo {
+  font-weight: bold;
+}
+
+/* Row of nav links with spacing */
+.ui-links {
+  display: flex;
+  gap: 16px;
+}
+
+/* Make the nav link text white */
+.ui-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Grid of product cards, three columns */
+.ui-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 16px;
+}
+
+/* Individual card: boxed, with content stacked vertically */
+.ui-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* Shared button look inside the cards */
+.ui-button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+}
